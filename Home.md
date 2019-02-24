@@ -16,7 +16,7 @@ Robovision has been developed on a mix of MacOS and Linux systems (Ubuntu, Raspb
     * Overlays
 * [Image stream preprocessing](https://github.com/skypanther/robovision/wiki/Image-stream-preprocessing)
 * [Target functions](https://github.com/skypanther/robovision/wiki/Targeting-functions)
-* Multithreaded video streaming
+* [Multithreaded video streaming](https://github.com/skypanther/robovision/wiki/Multithreaded-video-streaming)
 
 ## Basic usage:
 
