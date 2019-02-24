@@ -35,10 +35,13 @@ Robovision's core provides functions for image acquisition, adjustment, and over
 
 ## Overlays
 
-`rv.draw_arrow` &mdash; xx
-`rv.draw_border` &mdash; xx
-`rv.draw_crosshairs` &mdash; xx
-`rv.draw_text` &mdash; xx
+`rv.draw_arrow` &mdash; Draw an arrow pointing in any of the four cardinal directions.
+
+`rv.draw_border` &mdash; Draw a colored border around the outside edges of the image.
+
+`rv.draw_crosshairs` &mdash; Draw crosshairs centered on the image.
+
+`rv.draw_text` &mdash; Draw short bits of text on the image.
 
 
 
