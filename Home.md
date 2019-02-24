@@ -10,7 +10,7 @@ Robovision has been developed on a mix of MacOS and Linux systems (Ubuntu, Raspb
 
 ## Library components
 
-* Core functions
+* [Core functions](https://github.com/skypanther/robovision/wiki/Core-functions)
     * Basic image manipulation
     * Edge detection, flattening, etc.
     * Overlays
