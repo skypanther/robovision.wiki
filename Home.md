@@ -15,5 +15,5 @@ Robovision has been developed on a mix of MacOS and Linux systems (Ubuntu, Raspb
     * Edge detection, flattening, etc.
     * Overlays
 * Image stream preprocessing
-* Target functions
+* [Target functions](https://github.com/skypanther/robovision/wiki/Targeting-functions)
 * Multithreaded video streaming
